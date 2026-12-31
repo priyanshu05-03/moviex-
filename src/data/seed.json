@@ -1,0 +1,5 @@
+{"currentUserId":null,
+"users":[
+{"id":"u1","name":"Asha","bio":"Slow cinema and loud basslines.","following":["u2"],"watchlist":["m3"],"collections":[{"id":"c1","name":"Rainy evenings","itemIds":["m5","a1"]}],"top3":{"movie":["m1","m3","m5"],"song":["s2","s1","s4"]}},
+{"id":"u2","name":"Kabir","bio":"Rewatches more than he watches.","following":[],"watchlist":[],"collections":[],"top3":{"movie":["m4","m2","m1"],"song":["s3","s4","s2"]}}],
+"reviews":[{"id":"r1","userId":"u2","itemId":"m2","rating":5,"text":"The staircase shots say everything.","comments":[{"id":"k1","userId":"u1","text":"And that rain sequence."}]}]}

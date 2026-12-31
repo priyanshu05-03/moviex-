@@ -1,0 +1,12 @@
+[{"id":"m1","kind":"movie","title":"Spirited Away","by":"Hayao Miyazaki","year":2001},
+{"id":"m2","kind":"movie","title":"Parasite","by":"Bong Joon-ho","year":2019},
+{"id":"m3","kind":"movie","title":"Pather Panchali","by":"Satyajit Ray","year":1955},
+{"id":"m4","kind":"movie","title":"Interstellar","by":"Christopher Nolan","year":2014},
+{"id":"m5","kind":"movie","title":"In the Mood for Love","by":"Wong Kar-wai","year":2000},
+{"id":"s1","kind":"song","title":"Dreams","by":"Fleetwood Mac","year":1977},
+{"id":"s2","kind":"song","title":"Kun Faya Kun","by":"A. R. Rahman","year":2011},
+{"id":"s3","kind":"song","title":"Nights","by":"Frank Ocean","year":2016},
+{"id":"s4","kind":"song","title":"Teardrop","by":"Massive Attack","year":1998},
+{"id":"a1","kind":"album","title":"Kind of Blue","by":"Miles Davis","year":1959},
+{"id":"a2","kind":"album","title":"In Rainbows","by":"Radiohead","year":2007},
+{"id":"a3","kind":"album","title":"Rockstar","by":"A. R. Rahman","year":2011}]
