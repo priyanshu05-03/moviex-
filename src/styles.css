@@ -33,3 +33,16 @@ button[aria-pressed=true]{background:var(--mint);color:var(--obsidian)}
 .dialog>*{flex-shrink:0;margin:0}
 .signin{max-width:440px;padding-top:15vh}
 @media(max-width:520px){.podium{gap:8px}.art{font-size:.95rem;padding:8px}.art b{font-size:2rem}}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:1;justify-content:center;border-top:1px solid #9299A533}
+nav b{margin-right:24px}
+main{padding-bottom:160px}
+.backdrop{z-index:2}
+.tops{display:grid;grid-template-columns:1fr 1fr;gap:32px;background:var(--slate);border-radius:16px;padding:20px;margin-top:32px}
+.tops section{min-width:0}
+.tops h2{margin:0 0 16px;font-size:1.15rem}
+.tops .podium{gap:10px}
+.tops select{background:var(--obsidian);padding:6px}
+.tops .art{font-size:.9rem;padding:8px}
+.tops .art b{font-size:2.2rem}
+.tops .blank{background:var(--obsidian)}
+@media(max-width:700px){.tops{grid-template-columns:1fr}nav b{display:none}nav button{padding:6px 10px}}

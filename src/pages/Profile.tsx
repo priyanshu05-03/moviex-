@@ -21,8 +21,10 @@ export default function Profile({ user }: { user: User }) {
       {own
         ? <input className="bio" key={user.id} aria-label="Bio" placeholder="Add a short bio, then click away to save" defaultValue={user.bio} onBlur={e => act(api.saveBio(e.target.value))} />
         : <><p>{user.bio}</p><button className="primary" onClick={() => act(api.follow(user.id))}>{me.following.includes(user.id) ? 'Unfollow' : 'Follow'}</button></>}
-      <TopThree user={user} kind="movie" />
-      <TopThree user={user} kind="song" />
+    <div className="tops">
+        <TopThree user={user} kind="movie" />
+        <TopThree user={user} kind="song" />
+    </div>
       <h2>Watchlist</h2>
       <Shelf ids={user.watchlist} empty="Nothing saved yet. Open a movie to add it." />
       <h2>Collections</h2>
